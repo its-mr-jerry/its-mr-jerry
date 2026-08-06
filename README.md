@@ -47,14 +47,14 @@ A real-time analytics client built on KMP, implementing shared market calculator
 A serverless educational trip and travel package management portal with CSV exports, dynamic client states, and serverless data storage.
 - **Tech Stack**: React, Cloudflare Workers, Cloudflare D1 SQL database, Cloudflare R2, Cloudflare Pages.
 
----
+<!-- ---
 
 ### 📊 Github Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=its-mr-jerry&show_icons=true&theme=radical&bg_color=030014&title_color=6366f1&icon_color=10b981&text_color=94a3b8&border_color=1e1b4b" alt="Ankit's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=its-mr-jerry&layout=compact&theme=radical&bg_color=030014&title_color=6366f1&text_color=94a3b8&border_color=1e1b4b" alt="Top Languages" width="48%" />
-</div>
+  <img src="https://github-stats-extended.vercel.app/api?username=its-mr-jerry&show_icons=true&theme=radical&bg_color=030014&title_color=6366f1&icon_color=10b981&text_color=94a3b8&border_color=1e1b4b" alt="Ankit's GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=its-mr-jerry&layout=compact&theme=radical&bg_color=030014&title_color=6366f1&text_color=94a3b8&border_color=1e1b4b" alt="Top Languages" width="48%" />
+</div> -->
 
 ---
 
